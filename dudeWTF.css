@@ -14,9 +14,15 @@ p {
     color: #ffa4ea;
     }
 
-footer {
-    color: #ff7eee
+
+#confirmButton{
+    font-size: 120%;
+    font-family: 'Times New Roman', Times, serif;
     }
+
+#refreshbutton{
+    transform: rotate(-2deg);
+    } 
 
 .malware {
     position:fixed;
@@ -26,11 +32,7 @@ footer {
     transform: rotate(2deg);
     }
 
-#refreshbutton{
-    transform: rotate(-2deg);
-    } 
 
-#confirmButton{
-    font-size: 120%;
-    font-family: 'Times New Roman', Times, serif;
+footer {
+    color: #ff7eee
     }
