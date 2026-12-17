@@ -19,11 +19,11 @@ footer {
     }
 
 .malware {
-        position:fixed;
-        bottom: 60px;
-        right: 18%;
-        width: 54%;
-        transform: rotate(2deg);
+    position:fixed;
+    bottom: 60px;
+    right: 18%;
+    width: 54%;
+    transform: rotate(2deg);
     }
 
 #refreshbutton{
