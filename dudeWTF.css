@@ -36,3 +36,8 @@ p {
 footer {
     color: #ff7eee
     }
+
+#note {
+    transform: rotate(162deg)
+    
+}
