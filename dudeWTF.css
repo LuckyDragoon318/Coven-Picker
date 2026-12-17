@@ -1,30 +1,36 @@
 body {
-            background-color: #1CFF96;
-            font-family: Arial, sans-serif;
-            text-align: center;
-            padding: 50px;
-        }
-        h1 {
-            color: #ff64db;
-        }
-        p {
-            font-size: 18px;
-            color: #ffa4ea;
-        }
-        footer {
-            color: #ff7eee
-        }
-        .malware {
-            position:fixed;
-            bottom: 60px;
-            right: 18%;
-            width: 54%;
-            transform: rotate(2deg);
-        }
-        #refreshbutton{
-            transform: rotate(-2deg);
-        } 
-        #confirmButton{
-            font-size: 120%;
-            font-family: 'Times New Roman', Times, serif;
-        }
+    background-color: #1CFF96;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 50px;
+    }
+
+h1 {
+    color: #ff64db;
+    }
+
+p {
+    font-size: 18px;
+    color: #ffa4ea;
+    }
+
+footer {
+    color: #ff7eee
+    }
+
+.malware {
+        position:fixed;
+        bottom: 60px;
+        right: 18%;
+        width: 54%;
+        transform: rotate(2deg);
+    }
+
+#refreshbutton{
+    transform: rotate(-2deg);
+    } 
+
+#confirmButton{
+    font-size: 120%;
+    font-family: 'Times New Roman', Times, serif;
+    }
